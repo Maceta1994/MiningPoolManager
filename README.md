@@ -1,4 +1,3 @@
-<!-- fallback_MiningPoolManager_20261212230909_88090 -->
 
 # MiningPoolManager
 
